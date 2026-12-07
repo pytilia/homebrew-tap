@@ -5,10 +5,10 @@ class GoldlineCli < Formula
 
   desc "CLI for Goldline"
   homepage "https://github.com/pytilia/homebrew-tap"
-  url "https://github.com/pytilia/homebrew-tap/releases/download/goldline-cli-v0.3.0/goldline_cli-0.3.0-py3-none-any.whl",
+  url "https://github.com/pytilia/homebrew-tap/releases/download/goldline-cli-v0.3.1/goldline_cli-0.3.1-py3-none-any.whl",
       using: :nounzip
-  version "0.3.0"
-  sha256 "042e4a8c66bac738e253923dc4b387bf0695370438cd08ad037a38038d7f8d22"
+  version "0.3.1"
+  sha256 "9087ed9a4de9c70b78010697468b1b87229c658a2846b70caee2a90d07ace48e"
   license :cannot_represent # proprietary artifact; formula file MIT (see repo LICENSE)
 
   depends_on "python@3.15"
@@ -175,7 +175,7 @@ class GoldlineCli < Formula
     resources.each do |r|
       r.stage { venv.pip_install Pathname.pwd/r.downloader.basename }
     end
-    venv.pip_install_and_link buildpath/"goldline_cli-0.3.0-py3-none-any.whl"
+    venv.pip_install_and_link buildpath/"goldline_cli-0.3.1-py3-none-any.whl"
   end
 
   test do
